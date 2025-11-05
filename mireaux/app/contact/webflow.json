@@ -1,0 +1,7 @@
+{
+    "library": {
+        "name": "mireaux",
+        "components": ["./src/**/*.webflow.@(js|jsx|mjs|ts|tsx)"]
+    }
+}
+
